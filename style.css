@@ -36,3 +36,4 @@ footer{padding:55px 5vw;text-align:center;border-top:1px solid var(--line);color
 @media(max-width:620px){.hero-title{line-height:1.5}.stat strong{font-size:30px}.stat small{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .project-card-2{margin-top:30px}
+html{overflow-x:hidden;max-width:100%}.hero-visual{max-width:100%}
