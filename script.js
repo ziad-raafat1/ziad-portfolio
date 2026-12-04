@@ -113,7 +113,7 @@ $('#contactForm').addEventListener('submit', e=>{
   const data=new FormData(e.currentTarget);
   const subject=encodeURIComponent('Portfolio Contact — '+data.get('name'));
   const body=encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`);
-  window.location.href=`mailto:zeyad.rafaat@gmail.com?subject=${subject}&body=${body}`;
+  window.location.href=`mailto:zeyad.rafaat010@gmail.com?subject=${subject}&body=${body}`;
   $('#formNote').textContent='Opening your email client...';
 });
 
